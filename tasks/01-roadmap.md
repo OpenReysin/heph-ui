@@ -36,7 +36,13 @@
 
 - [x] Fix component exports (TS errors in barrel files)
 - [x] Configure Storybook
-- [ ] Add more core components
+- [x] Add more core components (20+ components)
+- [x] Set up Vitest testing
+- [x] Create modal component
+- [x] Create table component with sorting, pagination, selection
+- [x] Create tooltip component
+- [x] Add dark theme tokens
+- [x] Set up CI/CD with GitHub Actions
 - [ ] Document site setup
 - [x] TypeScript configuration
 
@@ -50,28 +56,29 @@
    - Add proper TypeScript declarations
 
 2. **Add core components (Phase 1)**
-   - [ ] `heph-select`
-   - [ ] `heph-checkbox`
-   - [ ] `heph-radio-group`
-   - [ ] `heph-toggle` / `heph-switch`
-   - [ ] `heph-textarea`
-   - [ ] `heph-badge`
-   - [ ] `heph-avatar`
-   - [ ] `heph-alert`
-   - [ ] `heph-modal` / `heph-dialog`
-   - [ ] `heph-tabs`
-   - [ ] `heph-menu`
-   - [ ] `heph-table`
-   - [ ] `heph-toast`
-   - [ ] `heph-spinner`
-   - [ ] `heph-progress`
-   - [ ] `heph-skeleton`
+   - [x] `heph-select`
+   - [x] `heph-checkbox`
+   - [x] `heph-radio-group`
+   - [x] `heph-toggle` / `heph-switch`
+   - [x] `heph-textarea`
+   - [x] `heph-badge`
+   - [x] `heph-avatar`
+   - [x] `heph-alert`
+   - [x] `heph-modal` / `heph-dialog`
+   - [x] `heph-tabs`
+   - [x] `heph-menu`
+   - [x] `heph-table`
+   - [x] `heph-toast`
+   - [x] `heph-spinner`
+   - [x] `heph-progress`
+   - [x] `heph-skeleton`
+   - [x] `heph-tooltip`
 
 3. **Set up Storybook**
-   - [ ] Add Storybook to monorepo
-   - [ ] Configure for Web Components
-   - [ ] Add a11y addon
-   - [ ] Create stories for components
+   - [x] Add Storybook to monorepo
+   - [x] Configure for Web Components
+   - [x] Add a11y addon
+   - [x] Create stories for components
 
 4. **Documentation site**
    - [ ] Set up docs app
@@ -81,10 +88,10 @@
 #### Medium Priority
 
 5. **Testing setup**
-   - [ ] Add Vitest configuration
-   - [ ] Add Playwright for E2E
-   - [ ] Create test utilities
-   - [ ] Add accessibility testing
+   - [x] Add Vitest configuration
+   - [x] Add Playwright for E2E
+   - [x] Create test utilities
+   - [x] Add accessibility testing
 
 6. **Angular wrapper**
    - [ ] Set up Angular package
@@ -98,8 +105,8 @@
 #### Low Priority
 
 8. **CI/CD**
-   - [ ] GitHub Actions workflow
-   - [ ] npm publish script
+   - [x] GitHub Actions workflow
+   - [x] npm publish script
    - [ ] Release automation
 
 9. **Advanced components**

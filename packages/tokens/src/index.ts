@@ -79,6 +79,87 @@ export const colors = {
   },
 };
 
+export const colorsDark = {
+  primary: {
+    50: '#1e293b',
+    100: '#334155',
+    200: '#475569',
+    300: '#64748b',
+    400: '#94a3b8',
+    500: '#3b82f6',
+    600: '#60a5fa',
+    700: '#93c5fd',
+    800: '#bfdbfe',
+    900: '#dbeafe',
+    950: '#eff6ff',
+  },
+  neutral: {
+    50: '#0f0f0f',
+    100: '#1a1a1a',
+    200: '#262626',
+    300: '#404040',
+    400: '#525252',
+    500: '#737373',
+    600: '#a3a3a3',
+    700: '#d4d4d8',
+    800: '#e4e4e7',
+    900: '#f4f4f5',
+    950: '#fafafa',
+  },
+  success: {
+    50: '#052e16',
+    100: '#14532d',
+    200: '#166534',
+    300: '#15803d',
+    400: '#16a34a',
+    500: '#22c55e',
+    600: '#4ade80',
+    700: '#86efac',
+    800: '#bbf7d0',
+    900: '#dcfce7',
+    950: '#f0fdf4',
+  },
+  warning: {
+    50: '#422006',
+    100: '#713f12',
+    200: '#854d0e',
+    300: '#a16207',
+    400: '#ca8a04',
+    500: '#eab308',
+    600: '#facc15',
+    700: '#fde047',
+    800: '#fef08a',
+    900: '#fef9c3',
+    950: '#fefce8',
+  },
+  error: {
+    50: '#450a0a',
+    100: '#7f1d1d',
+    200: '#991b1b',
+    300: '#b91c1c',
+    400: '#dc2626',
+    500: '#ef4444',
+    600: '#f87171',
+    700: '#fca5a5',
+    800: '#fecaca',
+    900: '#fee2e2',
+    950: '#fef2f2',
+  },
+  info: {
+    50: '#082f49',
+    100: '#0c4a6e',
+    200: '#075985',
+    300: '#0369a1',
+    400: '#0284c7',
+    500: '#0ea5e9',
+    600: '#38bdf8',
+    700: '#7dd3fc',
+    800: '#bae6fd',
+    900: '#e0f2fe',
+    950: '#f0f9ff',
+  },
+};
+
 export const typography = {
   fontFamily: {
     sans: '"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
@@ -158,10 +239,26 @@ export const shadows = {
   '2xl': '0 25px 50px -12px rgb(0 0 0 / 0.25)',
 };
 
+export const darkTheme = {
+  colors: colorsDark,
+  typography,
+  spacing,
+  radius,
+  shadows: {
+    ...shadows,
+    sm: '0 1px 2px 0 rgb(0 0 0 / 0.3)',
+    md: '0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3)',
+    lg: '0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3)',
+    xl: '0 20px 25px -5px rgb(0 0 0 / 0.3), 0 8px 10px -6px rgb(0 0 0 / 0.3)',
+    '2xl': '0 25px 50px -12px rgb(0 0 0 / 0.4)',
+  },
+};
+
 export default {
   colors,
   typography,
   spacing,
   radius,
   shadows,
+  darkTheme,
 };

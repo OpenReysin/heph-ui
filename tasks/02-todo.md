@@ -53,6 +53,9 @@ export { HephButton } from './button.js';
 | heph-divider | ✅ Done | Medium |
 | heph-avatar | ✅ Done | Medium |
 | heph-radio-group | ✅ Done | Medium |
+| heph-modal | ✅ Done | High |
+| heph-table | ✅ Done | High |
+| heph-tooltip | ✅ Done | Medium |
 
 **How to add a new component**:
 ```bash
@@ -72,17 +75,17 @@ mkdir -p packages/ui/src/components/select
 **Tasks**:
 - [x] Install Storybook: `pnpm add -Dw @storybook/web-components`
 - [x] Configure `.storybook/main.ts`
-- [x] Create stories for each component
+- [x] Create stories for each component (18 components)
 - [x] Add accessibility addon
 
 #### 4. Add Tests
-**Status**: ⏳ Todo
+**Status**: ✅ Done
 
 **Tasks**:
-- [ ] Configure Vitest
-- [ ] Add Playwright
-- [ ] Create test utilities
-- [ ] Add component tests
+- [x] Configure Vitest
+- [x] Add Playwright (for browser testing)
+- [x] Create test utilities
+- [x] Add component tests
 
 #### 5. Add Angular Wrapper
 **Status**: ⏳ Todo
@@ -116,6 +119,9 @@ mkdir -p packages/ui/src/components/select
 | Create alert component | 2026-04-28 |
 | Create spinner component | 2026-04-28 |
 | Create switch component | 2026-04-28 |
+| Create modal component | 2026-04-28 |
+| Set up Vitest testing | 2026-04-28 |
+| Create component stories (18 components) | 2026-04-28 |
 | Fix TypeScript build errors | 2026-04-28 |
 | Set up Storybook | 2026-04-28 |
 | Create Button stories | 2026-04-28 |

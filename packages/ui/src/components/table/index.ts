@@ -1,0 +1,1 @@
+export { HephTable, type TableSize, type TableVariant, type TableColumn, type TableRow } from './table.js';

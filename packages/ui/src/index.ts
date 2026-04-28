@@ -24,3 +24,6 @@ export { HephAvatar, type AvatarSize, type AvatarShape } from './components/avat
 export { HephTabs, HephTabPanel, type TabItem } from './components/tabs/index.js';
 export { HephMenu, HephMenuItem, type MenuItem } from './components/menu/index.js';
 export { HephToast, type ToastItem } from './components/toast/index.js';
+export { HephModal, type ModalSize, type ModalBackdrop } from './components/modal/index.js';
+export { HephTable, type TableSize, type TableVariant, type TableColumn, type TableRow } from './components/table/index.js';
+export { HephTooltip, type TooltipPosition, type TooltipVariant } from './components/tooltip/index.js';
