@@ -1,0 +1,200 @@
+---
+title: Dark Mode
+description: How to implement dark mode in Heph UI
+---
+
+# Dark Mode
+
+Heph UI supports dark mode through CSS variables and data attributes.
+
+## Quick Start
+
+### Enable Dark Mode
+
+Add the `data-theme="dark"` attribute to your HTML:
+
+```html
+<html data-theme="dark">
+  <body>
+    <heph-button>Button</heph-button>
+  </body>
+</html>
+```
+
+### Using CSS
+
+```css
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+```
+
+## Implementation
+
+### 1. Create Theme CSS
+
+Create `theme.css`:
+
+```css
+/* Light theme (default) */
+:root {
+  --heph-bg-primary: #ffffff;
+  --heph-bg-secondary: #f4f4f5;
+  --heph-text-primary: #18181b;
+  --heph-text-secondary: #52525b;
+  --heph-border: #e4e4e7;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --heph-bg-primary: #18181b;
+  --heph-bg-secondary: #27272a;
+  --heph-text-primary: #fafafa;
+  --heph-text-secondary: #a1a1aa;
+  --heph-border: #3f3f46;
+}
+```
+
+### 2. Apply Theme
+
+```css
+body {
+  background-color: var(--heph-bg-primary);
+  color: var(--heph-text-primary);
+}
+
+.card {
+  background-color: var(--heph-bg-secondary);
+  border-color: var(--heph-border);
+}
+```
+
+## Dark Theme Colors
+
+Heph UI provides dark theme color variables:
+
+```css
+[data-theme="dark"] {
+  /* Neutrals - inverted */
+  --heph-color-neutral-50: #0f0f0f;
+  --heph-color-neutral-100: #1a1a1a;
+  --heph-color-neutral-200: #262626;
+  --heph-color-neutral-800: #e4e4e7;
+  --heph-color-neutral-900: #f4f4f5;
+
+  /* Keep brand colors light */
+  --heph-color-primary-50: #1e293b;
+  --heph-color-primary-500: #60a5fa;
+  --heph-color-primary-600: #93c5fd;
+}
+```
+
+## Toggle Component
+
+Create a theme toggle:
+
+```javascript
+class ThemeToggle extends HTMLElement {
+  constructor() {
+    super();
+    this.toggle = this.toggle.bind(this);
+  }
+
+  connectedCallback() {
+    this.innerHTML = `
+      <button id="toggle" aria-label="Toggle theme">
+        🌙
+      </button>
+    `;
+    this.querySelector('#toggle').addEventListener('click', this.toggle);
+  }
+
+  toggle() {
+    const html = document.documentElement;
+    const current = html.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  }
+}
+
+customElements.define('theme-toggle', ThemeToggle);
+```
+
+## Persist Preference
+
+```javascript
+// On page load
+const saved = localStorage.getItem('theme');
+const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+if (saved) {
+  document.documentElement.setAttribute('data-theme', saved);
+} else if (prefersDark) {
+  document.documentElement.setAttribute('data-theme', 'dark');
+}
+```
+
+## Using with Tailwind
+
+If using Tailwind CSS:
+
+```javascript
+// tailwind.config.js
+module.exports = {
+  darkMode: 'class',
+  // ...
+}
+```
+
+```javascript
+// toggle.js
+document.documentElement.classList.toggle('dark');
+```
+
+## Component Examples
+
+### Button in Dark Mode
+
+```html
+<!-- Automatically adapts to dark mode -->
+<heph-button variant="primary">Primary</heph-button>
+<heph-button variant="outline">Outline</heph-button>
+<heph-button variant="ghost">Ghost</heph-button>
+```
+
+### Card in Dark Mode
+
+```html
+<heph-card>
+  <h3 slot="header">Dark Mode Card</h3>
+  <p>Content automatically adapts to the theme.</p>
+</heph-card>
+```
+
+## CSS Variables for Dark Mode
+
+```css
+:root {
+  /* Components will use these variables */
+  --heph-button-bg: var(--heph-color-primary-500);
+  --heph-input-bg: white;
+  --heph-card-bg: white;
+}
+
+/* Override in dark mode */
+[data-theme="dark"] {
+  --heph-input-bg: var(--heph-color-neutral-900);
+  --heph-card-bg: var(--heph-color-neutral-900);
+}
+```
+
+## Best Practices
+
+1. **Use CSS variables** - Let components handle theme changes automatically
+2. **Test all components** - Verify each component works in both themes
+3. **Provide system preference** - Respect `prefers-color-scheme`
+4. **Persist user choice** - Store preference in localStorage
+5. **Fouc prevention** - Set theme before render to prevent flash

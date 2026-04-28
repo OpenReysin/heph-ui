@@ -1,0 +1,256 @@
+---
+title: Contribution Guide
+description: How to contribute to Heph UI
+---
+
+# Contribution Guide
+
+Thank you for your interest in contributing to Heph UI! This guide will help you get started.
+
+## Development Setup
+
+### Prerequisites
+
+- Node.js 20.x or higher
+- pnpm 9.x
+- Git
+
+### Clone and Install
+
+```bash
+# Clone the repository
+git clone https://github.com/heph-ui/heph.git
+cd heph
+
+# Install dependencies
+pnpm install
+```
+
+### Development Commands
+
+```bash
+# Build all packages
+pnpm build
+
+# Start development mode
+pnpm dev
+
+# Run tests
+pnpm test
+
+# Run linting
+pnpm lint
+
+# Type checking
+pnpm typecheck
+
+# Run Storybook
+pnpm --filter @heph/ui storybook
+```
+
+## Project Structure
+
+```
+heph/
+├── apps/
+│   └── docs/           # Documentation site (Astro/Starlight)
+├── packages/
+│   ├── ui/            # Core Web Components (Lit.js)
+│   ├── react/         # React wrapper
+│   ├── vue/           # Vue wrapper
+│   └── tokens/        # Design tokens
+├── .github/
+│   └── workflows/     # CI/CD workflows
+└── turbo.json        # Turborepo configuration
+```
+
+## Creating a New Component
+
+### 1. Create Component Directory
+
+```bash
+mkdir -p packages/ui/src/components/my-component
+```
+
+### 2. Create Component File
+
+Create `my-component.ts`:
+
+```typescript
+import { LitElement, html, css } from 'lit';
+import { customElement, property } from 'lit/decorators.js';
+
+const myComponentStyles = css`
+  :host {
+    display: block;
+  }
+`;
+
+@customElement('heph-my-component')
+export class HephMyComponent extends LitElement {
+  static styles = [myComponentStyles];
+
+  @property({ type: String })
+  variant = 'primary';
+
+  render() {
+    return html`
+      <div class="heph-my-component variant-${this.variant}">
+        <slot></slot>
+      </div>
+    `;
+  }
+}
+```
+
+### 3. Create Index Export
+
+Create `index.ts`:
+
+```typescript
+export { HephMyComponent } from './my-component.js';
+```
+
+### 4. Add to Main Export
+
+Update `packages/ui/src/index.ts`:
+
+```typescript
+export { HephMyComponent } from './components/my-component/index.js';
+```
+
+### 5. Create Storybook Story
+
+Create `my-component.stories.ts`:
+
+```typescript
+import type { Meta, StoryObj } from '@storybook/web-components';
+import { html } from 'lit';
+
+const meta: Meta = {
+  title: 'Components/MyComponent',
+  component: 'heph-my-component',
+};
+
+export default meta;
+
+export const Default: StoryObj = {
+  render: () => html`
+    <heph-my-component variant="primary">Content</heph-my-component>
+  `,
+};
+```
+
+## Coding Standards
+
+### TypeScript
+
+- Use TypeScript for all new code
+- Define proper types for properties and events
+- Avoid `any` type
+
+### Lit.js Best Practices
+
+- Use `@customElement`, `@property`, `@state` decorators
+- Use CSS custom properties for theming
+- Include proper ARIA attributes for accessibility
+
+### CSS
+
+- Use CSS custom properties for all themeable values
+- Follow the existing naming convention (`heph-[component]-[element]`)
+- Include hover/focus/disabled states
+
+## Testing
+
+### Unit Tests
+
+Add tests in `src/components/*/*.test.ts`:
+
+```typescript
+import { expect, test, describe } from 'vitest';
+import { fixture, html } from '@open-wc/testing-helpers';
+import './my-component.js';
+
+describe('heph-my-component', () => {
+  test('renders with content', async () => {
+    const el = await fixture(html`<heph-my-component>Test</heph-my-component>`);
+    expect(el.textContent).to.include('Test');
+  });
+});
+```
+
+Run tests:
+```bash
+pnpm test
+```
+
+### Storybook
+
+Test components visually using Storybook:
+
+```bash
+pnpm --filter @heph/ui storybook
+```
+
+## Pull Request Process
+
+### 1. Create a Feature Branch
+
+```bash
+git checkout -b feature/my-new-feature
+```
+
+### 2. Make Your Changes
+
+- Write your code
+- Add tests
+- Update documentation if needed
+
+### 3. Run Quality Checks
+
+```bash
+pnpm lint
+pnpm typecheck
+pnpm build
+pnpm test
+```
+
+### 4. Commit Your Changes
+
+We use [Conventional Commits](https://www.conventionalcommits.org/):
+
+```bash
+git add .
+git commit -m "feat: add new my-component"
+```
+
+### 5. Submit a Pull Request
+
+- Push to your fork
+- Create a pull request against `main`
+- Fill out the PR template
+- Wait for review
+
+## Commit Message Format
+
+```
+<type>(<scope>): <description>
+
+[optional body]
+
+[optional footer]
+```
+
+Types:
+- `feat`: New feature
+- `fix`: Bug fix
+- `docs`: Documentation
+- `style`: Formatting
+- `refactor`: Code restructuring
+- `test`: Adding tests
+- `chore`: Maintenance
+
+## License
+
+By contributing to Heph UI, you agree that your contributions will be licensed under the [MIT License](https://github.com/heph-ui/heph/blob/main/LICENSE).

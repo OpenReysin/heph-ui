@@ -1,0 +1,101 @@
+---
+title: Input
+description: Input component documentation
+---
+
+# Input
+
+The Input component allows users to enter text data.
+
+## Import
+
+```typescript
+import { HephInput } from '@heph/ui';
+```
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `label` | `string` | `''` | Label text displayed above input |
+| `placeholder` | `string` | `''` | Placeholder text |
+| `type` | `'text' \| 'password' \| 'email' \| 'number' \| 'tel' \| 'search' \| 'url'` | `'text'` | Input type |
+| `value` | `string` | `''` | Current value |
+| `defaultValue` | `string` | `''` | Default value |
+| `disabled` | `boolean` | `false` | Disables the input |
+| `readonly` | `boolean` | `false` | Makes input readonly |
+| `required` | `boolean` | `false` | Marks field as required |
+| `error` | `string` | `''` | Error message |
+| `hint` | `string` | `''` | Helper text |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Input size |
+| `name` | `string` | `''` | Name attribute |
+| `id` | `string` | `''` | ID attribute |
+
+## Events
+
+| Event | Description |
+|-------|-------------|
+| `heph-input` | Emitted when value changes |
+
+## Usage
+
+### Basic
+
+```html
+<heph-input label="Username" placeholder="Enter username"></heph-input>
+```
+
+### With Hint
+
+```html
+<heph-input
+  label="Email"
+  type="email"
+  placeholder="you@example.com"
+  hint="We'll never share your email"
+></heph-input>
+```
+
+### With Error
+
+```html
+<heph-input
+  label="Password"
+  type="password"
+  error="Password must be at least 8 characters"
+></heph-input>
+```
+
+### Required Field
+
+```html
+<heph-input label="Name" required placeholder="Enter your name"></heph-input>
+```
+
+### Disabled
+
+```html
+<heph-input label="Disabled" disabled value="Cannot edit"></heph-input>
+```
+
+### Sizes
+
+```html
+<heph-input size="sm" label="Small"></heph-input>
+<heph-input size="md" label="Medium"></heph-input>
+<heph-input size="lg" label="Large"></heph-input>
+```
+
+## CSS Variables
+
+```css
+heph-input {
+  --heph-input-label-color: var(--heph-color-neutral-700);
+  --heph-input-label-font-size: var(--heph-font-size-sm);
+  --heph-input-font-size: var(--heph-font-size-base);
+  --heph-input-background: white;
+  --heph-input-border-color: var(--heph-color-neutral-300);
+  --heph-input-border-radius: var(--heph-radius-md);
+  --heph-input-focus-ring: var(--heph-color-primary-500);
+}
+```

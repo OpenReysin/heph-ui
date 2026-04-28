@@ -1,0 +1,97 @@
+---
+title: Button
+description: Button component documentation
+---
+
+# Button
+
+The Button component is a clickable interactive element that triggers actions.
+
+## Import
+
+```typescript
+import { HephButton } from '@heph/ui';
+```
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `variant` | `'primary' \| 'secondary' \| 'outline' \| 'ghost'` | `'primary'` | Visual style variant |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Button size |
+| `disabled` | `boolean` | `false` | Disables the button |
+| `type` | `'button' \| 'submit' \| 'reset'` | `'button'` | Button type attribute |
+| `fullWidth` | `boolean` | `false` | Makes button full width |
+
+## Slots
+
+| Slot | Description |
+|------|-------------|
+| `default` | Button label content |
+| `left` | Icon or content on the left |
+| `right` | Icon or content on the right |
+
+## Usage
+
+### Variants
+
+```html
+<heph-button variant="primary">Primary</heph-button>
+<heph-button variant="secondary">Secondary</heph-button>
+<heph-button variant="outline">Outline</heph-button>
+<heph-button variant="ghost">Ghost</heph-button>
+```
+
+### Sizes
+
+```html
+<heph-button size="sm">Small</heph-button>
+<heph-button size="md">Medium</heph-button>
+<heph-button size="lg">Large</heph-button>
+```
+
+### With Icon
+
+```html
+<heph-button>
+  <span slot="left">🚀</span>
+  Launch
+</heph-button>
+
+<heph-button>
+  Download
+  <span slot="right">⬇️</span>
+</heph-button>
+```
+
+### Disabled State
+
+```html
+<heph-button disabled>Disabled</heph-button>
+```
+
+### Full Width
+
+```html
+<heph-button full-width>Full Width Button</heph-button>
+```
+
+## CSS Variables
+
+```css
+heph-button {
+  --heph-button-background: var(--heph-color-primary-500);
+  --heph-button-color: white;
+  --heph-button-border-radius: var(--heph-radius-md);
+  --heph-button-font-weight: 500;
+  --heph-button-padding: 0.5rem 1rem;
+  --heph-button-transition: all 0.15s ease;
+}
+```
+
+## Accessibility
+
+- Uses native `<button>` element
+- Supports keyboard navigation
+- Disabled state is properly announced
+- Focus states are visible

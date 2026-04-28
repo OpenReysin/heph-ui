@@ -1,0 +1,27 @@
+---
+title: Progress
+description: Progress component documentation
+---
+
+# Progress
+
+A progress bar component for showing completion status.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `value` | `number` | `0` | Current value (0-100) |
+| `max` | `number` | `100` | Maximum value |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Progress bar size |
+| `variant` | `'primary' \| 'success' \| 'warning' \| 'error'` | `'primary'` | Progress color |
+| `showLabel` | `boolean` | `false` | Show percentage label |
+| `indeterminate` | `boolean` | `false` | Show indeterminate state |
+
+## Usage
+
+```html
+<heph-progress value="50"></heph-progress>
+<heph-progress value="75" variant="success" show-label></heph-progress>
+<heph-progress indeterminate></heph-progress>
+```

@@ -1,0 +1,32 @@
+---
+title: Textarea
+description: Textarea component documentation
+---
+
+# Textarea
+
+A multi-line text input component.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `label` | `string` | `''` | Label text |
+| `placeholder` | `string` | `''` | Placeholder text |
+| `value` | `string` | `''` | Current value |
+| `rows` | `number` | `4` | Number of rows |
+| `disabled` | `boolean` | `false` | Disables the textarea |
+| `readonly` | `boolean` | `false` | Makes readonly |
+| `required` | `boolean` | `false` | Marks as required |
+| `error` | `string` | `''` | Error message |
+| `hint` | `string` | `''` | Helper text |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Textarea size |
+| `maxlength` | `number` | `0` | Maximum characters |
+| `minlength` | `number` | `0` | Minimum characters |
+
+## Usage
+
+```html
+<heph-textarea label="Message" placeholder="Enter your message"></heph-textarea>
+<heph-textarea label="Bio" rows="5" hint="Max 500 characters" maxlength="500"></heph-textarea>
+```

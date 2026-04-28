@@ -1,0 +1,196 @@
+---
+title: CSS Variables
+description: Complete reference of CSS custom properties in Heph UI
+---
+
+# CSS Variables
+
+Heph UI uses CSS custom properties (variables) for theming and customization.
+
+## Color Variables
+
+### Primary Colors
+
+```css
+:root {
+  --heph-color-primary-50: #eff6ff;
+  --heph-color-primary-100: #dbeafe;
+  --heph-color-primary-200: #bfdbfe;
+  --heph-color-primary-300: #93c5fd;
+  --heph-color-primary-400: #60a5fa;
+  --heph-color-primary-500: #3b82f6;
+  --heph-color-primary-600: #2563eb;
+  --heph-color-primary-700: #1d4ed8;
+  --heph-color-primary-800: #1e40af;
+  --heph-color-primary-900: #1e3a8a;
+  --heph-color-primary-950: #172554;
+}
+```
+
+### Neutral Colors
+
+```css
+:root {
+  --heph-color-neutral-50: #fafafa;
+  --heph-color-neutral-100: #f4f4f5;
+  --heph-color-neutral-200: #e4e4e7;
+  --heph-color-neutral-300: #d4d4d8;
+  --heph-color-neutral-400: #a1a1aa;
+  --heph-color-neutral-500: #71717a;
+  --heph-color-neutral-600: #52525b;
+  --heph-color-neutral-700: #3f3f46;
+  --heph-color-neutral-800: #27272a;
+  --heph-color-neutral-900: #18181b;
+  --heph-color-neutral-950: #09090b;
+}
+```
+
+### Semantic Colors
+
+```css
+:root {
+  /* Success */
+  --heph-color-success-50: #f0fdf4;
+  --heph-color-success-500: #22c55e;
+  --heph-color-success-600: #16a34a;
+
+  /* Warning */
+  --heph-color-warning-50: #fefce8;
+  --heph-color-warning-500: #eab308;
+  --heph-color-warning-600: #ca8a04;
+
+  /* Error */
+  --heph-color-error-50: #fef2f2;
+  --heph-color-error-500: #ef4444;
+  --heph-color-error-600: #dc2626;
+
+  /* Info */
+  --heph-color-info-50: #f0f9ff;
+  --heph-color-info-500: #0ea5e9;
+  --heph-color-info-600: #0284c7;
+}
+```
+
+## Typography Variables
+
+```css
+:root {
+  --heph-font-family-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --heph-font-family-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace;
+
+  --heph-font-size-xs: 0.75rem;
+  --heph-font-size-sm: 0.875rem;
+  --heph-font-size-base: 1rem;
+  --heph-font-size-lg: 1.125rem;
+  --heph-font-size-xl: 1.25rem;
+  --heph-font-size-2xl: 1.5rem;
+  --heph-font-size-3xl: 1.875rem;
+  --heph-font-size-4xl: 2.25rem;
+  --heph-font-size-5xl: 3rem;
+
+  --heph-font-weight-normal: 400;
+  --heph-font-weight-medium: 500;
+  --heph-font-weight-semibold: 600;
+  --heph-font-weight-bold: 700;
+}
+```
+
+## Spacing Variables
+
+```css
+:root {
+  --heph-spacing-0: 0;
+  --heph-spacing-1: 0.25rem;   /* 4px */
+  --heph-spacing-2: 0.5rem;    /* 8px */
+  --heph-spacing-3: 0.75rem;   /* 12px */
+  --heph-spacing-4: 1rem;      /* 16px */
+  --heph-spacing-5: 1.25rem;   /* 20px */
+  --heph-spacing-6: 1.5rem;    /* 24px */
+  --heph-spacing-8: 2rem;      /* 32px */
+  --heph-spacing-10: 2.5rem;   /* 40px */
+  --heph-spacing-12: 3rem;     /* 48px */
+}
+```
+
+## Border Radius
+
+```css
+:root {
+  --heph-radius-none: 0;
+  --heph-radius-sm: 0.125rem;
+  --heph-radius-md: 0.375rem;
+  --heph-radius-lg: 0.5rem;
+  --heph-radius-xl: 0.75rem;
+  --heph-radius-2xl: 1rem;
+  --heph-radius-full: 9999px;
+}
+```
+
+## Shadows
+
+```css
+:root {
+  --heph-shadow-none: none;
+  --heph-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --heph-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --heph-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --heph-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --heph-shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+```
+
+## Customization Example
+
+### Change Primary Color
+
+```css
+:root {
+  --heph-color-primary-500: #8b5cf6;
+  --heph-color-primary-600: #7c3aed;
+  --heph-color-primary-700: #6d28d9;
+}
+```
+
+### Dark Theme
+
+```css
+[data-theme="dark"] {
+  --heph-color-neutral-50: #0f0f0f;
+  --heph-color-neutral-100: #1a1a1a;
+  --heph-color-neutral-200: #262626;
+  --heph-color-neutral-900: #fafafa;
+}
+```
+
+### Custom Component Style
+
+```css
+.my-button {
+  --heph-button-background: var(--heph-color-primary-500);
+  --heph-button-color: white;
+  --heph-button-border-radius: var(--heph-radius-lg);
+  --heph-button-padding: 0.75rem 1.5rem;
+}
+```
+
+## Using with Components
+
+Override at component level:
+
+```css
+heph-button {
+  --heph-button-font-size: 1rem;
+  --heph-button-font-weight: 600;
+}
+
+heph-input {
+  --heph-input-border-color: var(--heph-color-neutral-300);
+  --heph-input-focus-ring: var(--heph-color-primary-500);
+}
+
+heph-card {
+  --heph-card-background: white;
+  --heph-card-border-color: var(--heph-color-neutral-200);
+  --heph-card-border-radius: var(--heph-radius-lg);
+}
+```

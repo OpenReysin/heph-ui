@@ -1,0 +1,48 @@
+---
+title: Toast
+description: Toast component documentation
+---
+
+# Toast
+
+A notification toast component for displaying messages.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `position` | `'top-right' \| 'top-left' \| 'bottom-right' \| 'bottom-left' \| 'top-center' \| 'bottom-center'` | `'bottom-right'` | Toast position |
+
+## Methods
+
+| Method | Description |
+|--------|-------------|
+| `show(options)` | Show a toast with options |
+| `info(title, description)` | Show info toast |
+| `success(title, description)` | Show success toast |
+| `warning(title, description)` | Show warning toast |
+| `error(title, description)` | Show error toast |
+| `dismiss(id)` | Dismiss a toast by ID |
+
+## Type: ToastItem
+
+```typescript
+interface ToastItem {
+  id: string;
+  title: string;
+  description?: string;
+  variant: 'info' | 'success' | 'warning' | 'error';
+  duration?: number;
+}
+```
+
+## Usage
+
+```html
+<heph-toast id="toast" position="bottom-right"></heph-toast>
+
+<script>
+  const toast = document.getElementById('toast');
+  toast.success('Saved!', 'Changes saved successfully');
+</script>
+```

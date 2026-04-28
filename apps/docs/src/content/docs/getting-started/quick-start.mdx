@@ -1,0 +1,213 @@
+---
+title: Quick Start
+description: Get up and running with Heph UI in minutes
+---
+
+# Quick Start
+
+This guide will help you create a simple application using Heph UI components.
+
+## Basic Setup
+
+### 1. Create a Project
+
+Create a new HTML file or use an existing project:
+
+```bash
+# Create a new directory
+mkdir my-heph-app
+cd my-heph-app
+
+# Initialize a package
+pnpm init
+```
+
+### 2. Install Heph UI
+
+```bash
+pnpm add @heph/ui
+```
+
+### 3. Create Your First Page
+
+Create an `index.html` file:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Heph UI App</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+  </style>
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <h1>Welcome to Heph UI</h1>
+  <div id="app"></div>
+</body>
+</html>
+```
+
+### 4. Import Components
+
+Create a `main.js` file:
+
+```javascript
+import '@heph/ui';
+
+const app = document.getElementById('app');
+
+app.innerHTML = `
+  <div style="display: flex; flex-direction: column; gap: 1rem;">
+    <heph-button variant="primary">Primary Button</heph-button>
+    <heph-button variant="secondary">Secondary Button</heph-button>
+    <heph-button variant="outline">Outline Button</heph-button>
+    
+    <heph-input 
+      label="Username" 
+      placeholder="Enter your username"
+    ></heph-input>
+    
+    <heph-input 
+      label="Email" 
+      type="email" 
+      placeholder="you@example.com"
+    ></heph-input>
+    
+    <heph-select 
+      label="Country" 
+      placeholder="Select a country"
+      .options="$[
+        { value: 'us', label: 'United States' },
+        { value: 'uk', label: 'United Kingdom' },
+        { value: 'ca', label: 'Canada' }
+      ]}"
+    ></heph-select>
+    
+    <heph-checkbox label="I agree to the terms"></heph-checkbox>
+    
+    <heph-card>
+      <h3 slot="header">Welcome Card</h3>
+      <p>This is a sample card component with content.</p>
+    </heph-card>
+  </div>
+`;
+```
+
+### 5. Run Your App
+
+Serve the files using a local server:
+
+```bash
+# Using pnpm
+pnpm add -D vite
+pnpm exec vite
+
+# Or using npx
+npx serve .
+```
+
+Open http://localhost:5173 in your browser.
+
+## Using with React
+
+Create a React project:
+
+```bash
+pnpm create vite my-react-app --template react
+cd my-react-app
+pnpm add @heph/react
+```
+
+Update `src/App.jsx`:
+
+```jsx
+import { HephButton, HephInput, HephCard } from '@heph/react';
+
+function App() {
+  return (
+    <div style={{ padding: '2rem' }}>
+      <h1>React with Heph UI</h1>
+      
+      <HephInput 
+        label="Name" 
+        placeholder="Enter your name" 
+      />
+      
+      <HephButton variant="primary" style={{ marginTop: '1rem' }}>
+        Submit
+      </HephButton>
+      
+      <HephCard style={{ marginTop: '1rem' }}>
+        <h3 slot="header">Card Title</h3>
+        <p>This is a card in React!</p>
+      </HephCard>
+    </div>
+  );
+}
+
+export default App;
+```
+
+## Using with Vue
+
+Create a Vue project:
+
+```bash
+pnpm create vue my-vue-app
+cd my-vue-app
+pnpm add @heph/vue
+```
+
+Update `src/App.vue`:
+
+```vue
+<script setup>
+import { HephButton, HephInput, HephCard } from '@heph/vue';
+</script>
+
+<template>
+  <div style="padding: 2rem;">
+    <h1>Vue with Heph UI</h1>
+    
+    <HephInput 
+      label="Name" 
+      placeholder="Enter your name" 
+    />
+    
+    <HephButton variant="primary" style="margin-top: 1rem;">
+      Submit
+    </HephButton>
+    
+    <HephCard style="margin-top: 1rem;">
+      <h3 slot="header">Card Title</h3>
+      <p>This is a card in Vue!</p>
+    </HephCard>
+  </div>
+</template>
+```
+
+## Component Examples
+
+Explore more components in the [Components](/components/button) section:
+
+- **Form Components**: Button, Input, Select, Checkbox, Radio, Switch, Textarea
+- **Layout**: Card, Divider
+- **Feedback**: Alert, Toast, Progress, Spinner, Skeleton
+- **Navigation**: Tabs, Menu
+- **Data Display**: Table, Badge, Avatar
+- **Overlay**: Modal, Tooltip
+
+## Next Steps
+
+- Explore all [Components](/components/button)
+- Learn about [Theming](/design-system/css-variables)
+- Set up [Dark Mode](/design-system/dark-mode)

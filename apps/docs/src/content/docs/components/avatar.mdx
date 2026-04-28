@@ -1,0 +1,26 @@
+---
+title: Avatar
+description: Avatar component documentation
+---
+
+# Avatar
+
+A user avatar component with image or fallback support.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `src` | `string` | `''` | Image source URL |
+| `alt` | `string` | `''` | Alt text |
+| `name` | `string` | `''` | Name for initials fallback |
+| `size` | `'sm' \| 'md' \| 'lg' \| 'xl'` | `'md'` | Avatar size |
+| `shape` | `'circle' \| 'square' \| 'rounded'` | `'circle'` | Avatar shape |
+
+## Usage
+
+```html
+<heph-avatar src="https://example.com/avatar.jpg" alt="User"></heph-avatar>
+<heph-avatar name="John Doe"></heph-avatar>
+<heph-avatar size="xl" src="https://example.com/photo.jpg"></heph-avatar>
+```

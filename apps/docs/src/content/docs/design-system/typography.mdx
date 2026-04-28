@@ -1,0 +1,114 @@
+---
+title: Typography
+description: Typography system and font guidelines for Heph UI
+---
+
+# Typography
+
+Heph UI uses a consistent typography system built on the Inter font family.
+
+## Font Family
+
+The default font family is **Inter** with system-ui fallback:
+
+```css
+--heph-font-family-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+--heph-font-family-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, monospace;
+```
+
+## Font Sizes
+
+| Token | Size | Line Height | Usage |
+|-------|------|-------------|-------|
+| `--heph-font-size-xs` | 0.75rem (12px) | 1rem | Captions, badges |
+| `--heph-font-size-sm` | 0.875rem (14px) | 1.25rem | Secondary text, small UI |
+| `--heph-font-size-base` | 1rem (16px) | 1.5rem | Body text |
+| `--heph-font-size-lg` | 1.125rem (18px) | 1.75rem | Subheadings |
+| `--heph-font-size-xl` | 1.25rem (20px) | 1.75rem | Section headers |
+| `--heph-font-size-2xl` | 1.5rem (24px) | 2rem | Page titles |
+| `--heph-font-size-3xl` | 1.875rem (30px) | 2.25rem | Hero text |
+| `--heph-font-size-4xl` | 2.25rem (36px) | 2.5rem | Large displays |
+| `--heph-font-size-5xl` | 3rem (48px) | 1 | Hero headlines |
+
+## Font Weights
+
+| Token | Weight | Usage |
+|-------|--------|-------|
+| `--heph-font-weight-normal` | 400 | Body text |
+| `--heph-font-weight-medium` | 500 | Labels, small headings |
+| `--heph-font-weight-semibold` | 600 | Headings, important text |
+| `--heph-font-weight-bold` | 700 | Emphasis, buttons |
+
+## Typography Demo
+
+<div class="typography-demo">
+  <p style="font-size: 3rem; font-weight: 700;">Heading 1 - 3rem</p>
+  <p style="font-size: 2.25rem; font-weight: 600;">Heading 2 - 2.25rem</p>
+  <p style="font-size: 1.5rem; font-weight: 600;">Heading 3 - 1.5rem</p>
+  <p style="font-size: 1.25rem; font-weight: 500;">Heading 4 - 1.25rem</p>
+  <p>Body text - 1rem regular</p>
+  <p style="font-size: 0.875rem;">Small text - 0.875rem</p>
+  <p style="font-size: 0.75rem;">Caption - 0.75rem</p>
+</div>
+
+## Usage
+
+### In Components
+
+Components use typography tokens automatically:
+
+```html
+<heph-button>Button Text</heph-button>
+<heph-input label="Input Label"></heph-input>
+<heph-card>
+  <h3 slot="header">Card Title</h3>
+  <p>Card content...</p>
+</heph-card>
+```
+
+### Custom Typography
+
+Override in your CSS:
+
+```css
+:root {
+  --heph-font-family-sans: "Your Font", system-ui, sans-serif;
+  --heph-font-size-base: 18px;
+  --heph-font-weight-medium: 600;
+}
+```
+
+### Monospace Text
+
+For code snippets:
+
+```css
+.code-sample {
+  font-family: var(--heph-font-family-mono);
+  font-size: var(--heph-font-size-sm);
+  background: var(--heph-color-neutral-100);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--heph-radius-md);
+}
+```
+
+## Line Heights
+
+| Token | Value | Usage |
+|-------|-------|-------|
+| `--heph-line-height-none` | 1 | Tight headings |
+| `--heph-line-height-tight` | 1.25 | Headings |
+| `--heph-line-height-snug` | 1.375 | Subheadings |
+| `--heph-line-height-normal` | 1.5 | Body text |
+| `--heph-line-height-relaxed` | 1.625 | Long content |
+| `--heph-line-height-loose` | 2 | Captions |
+
+## Letter Spacing
+
+| Token | Value | Usage |
+|-------|-------|-------|
+| `--heph-letter-spacing-tighter` | -0.05em | Large headings |
+| `--heph-letter-spacing-tight` | -0.025em | Small headings |
+| `--heph-letter-spacing-normal` | 0 | Body text |
+| `--heph-letter-spacing-wide` | 0.025em | Buttons |
+| `--heph-letter-spacing-wider` | 0.05em | All caps |

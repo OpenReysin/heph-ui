@@ -1,0 +1,51 @@
+---
+title: Card
+description: Card component documentation
+---
+
+# Card
+
+A flexible container component for grouping related content.
+
+## Import
+
+```typescript
+import { HephCard } from '@heph/ui';
+```
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `padding` | `'none' \| 'sm' \| 'md' \| 'lg'` | `'md'` | Internal padding |
+| `elevation` | `'none' \| 'sm' \| 'md' \| 'lg'` | `'md'` | Shadow elevation |
+| `bordered` | `boolean` | `false` | Shows border |
+| `interactive` | `boolean` | `false` | Hover effects |
+
+## Slots
+
+| Slot | Description |
+|------|-------------|
+| `default` | Card body content |
+| `header` | Card header content |
+| `footer` | Card footer content |
+
+## Usage
+
+```html
+<heph-card>
+  <h3 slot="header">Card Title</h3>
+  <p>Card content goes here.</p>
+  <div slot="footer">Footer content</div>
+</heph-card>
+```
+
+## CSS Variables
+
+```css
+heph-card {
+  --heph-card-background: white;
+  --heph-card-border-color: transparent;
+  --heph-card-border-radius: var(--heph-radius-lg);
+}
+```

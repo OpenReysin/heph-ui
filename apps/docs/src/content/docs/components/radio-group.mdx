@@ -1,0 +1,52 @@
+---
+title: Radio Group
+description: Radio Group component documentation
+---
+
+# Radio Group
+
+A radio button group for selecting one option from multiple choices.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `label` | `string` | `''` | Group label |
+| `value` | `string` | `''` | Selected value |
+| `options` | `RadioOption[]` | `[]` | Array of radio options |
+| `disabled` | `boolean` | `false` | Disables the group |
+| `vertical` | `boolean` | `false` | Vertical layout |
+| `name` | `string` | `''` | Group name |
+| `required` | `boolean` | `false` | Marks as required |
+
+## Type: RadioOption
+
+```typescript
+interface RadioOption {
+  value: string;
+  label: string;
+  disabled?: boolean;
+}
+```
+
+## Usage
+
+```html
+<heph-radio-group
+  label="Choose an option"
+  .options="$[
+    { value: 'option1', label: 'Option 1' },
+    { value: 'option2', label: 'Option 2' },
+    { value: 'option3', label: 'Option 3' }
+  ]"
+></heph-radio-group>
+
+<heph-radio-group
+  label="Vertical list"
+  .options="$[
+    { value: 'a', label: 'Option A' },
+    { value: 'b', label: 'Option B' }
+  ]"
+  vertical
+></heph-radio-group>
+```

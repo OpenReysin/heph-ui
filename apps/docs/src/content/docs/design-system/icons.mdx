@@ -1,0 +1,143 @@
+---
+title: Icons
+description: Icons system and usage in Heph UI
+---
+
+# Icons
+
+Heph UI uses inline SVG icons for maximum flexibility and performance.
+
+## Usage
+
+### Using Icon Component
+
+Some components support icons directly:
+
+```html
+<heph-button>
+  <span slot="left">🚀</span>
+  Launch
+</heph-button>
+
+<heph-tabs
+  .items="$[
+    { value: 'home', label: 'Home', icon: '🏠' },
+    { value: 'settings', label: 'Settings', icon: '⚙️' }
+  ]"
+></heph-tabs>
+```
+
+### Inline SVG
+
+Use inline SVG for custom icons:
+
+```html
+<svg 
+  width="20" 
+  height="20" 
+  viewBox="0 0 24 24" 
+  fill="none" 
+  stroke="currentColor" 
+  stroke-width="2"
+>
+  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+  <path d="M2 17l10 5 10-5" />
+  <path d="M2 12l10 5 10-5" />
+</svg>
+```
+
+## Common Icons
+
+### Navigation
+
+| Icon | SVG |
+|------|-----|
+| Home | `<svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>` |
+| Menu | `<svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>` |
+| Chevron | `<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>` |
+
+### Actions
+
+| Icon | SVG |
+|------|-----|
+| Plus | `<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>` |
+| Search | `<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>` |
+| Edit | `<svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>` |
+| Delete | `<svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>` |
+
+### Status
+
+| Icon | SVG |
+|------|-----|
+| Check | `<svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>` |
+| X / Close | `<svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>` |
+| Info | `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>` |
+| Alert | `<svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>` |
+
+### Arrows
+
+| Icon | SVG |
+|------|-----|
+| Arrow Up | `<svg viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>` |
+| Arrow Down | `<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>` |
+| Arrow Left | `<svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>` |
+| Arrow Right | `<svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>` |
+
+## Icon Libraries
+
+You can use any icon library with Heph UI:
+
+### Phosphor Icons
+
+```html
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+<i class="ph-bold ph-house"></i>
+```
+
+### Heroicons
+
+```html
+<!-- Download SVG from heroicons.com -->
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
+</svg>
+```
+
+### Lucide
+
+```html
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<i data-lucide="home"></i>
+<script>
+  lucide.createIcons();
+</script>
+```
+
+## Icon Styling
+
+### Size
+
+```css
+.icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.icon-sm { width: 1rem; height: 1rem; }
+.icon-md { width: 1.5rem; height: 1.5rem; }
+.icon-lg { width: 2rem; height: 2rem; }
+```
+
+### Color
+
+```css
+.icon {
+  color: var(--heph-color-neutral-600);
+}
+
+.icon:hover {
+  color: var(--heph-color-primary-600);
+}
+```

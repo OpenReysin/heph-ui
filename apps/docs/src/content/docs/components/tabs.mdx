@@ -1,0 +1,45 @@
+---
+title: Tabs
+description: Tabs component documentation
+---
+
+# Tabs
+
+A tabbed navigation component.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `items` | `TabItem[]` | `[]` | Array of tab items |
+| `activeTab` | `string` | `''` | Active tab value |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Tab size |
+| `vertical` | `boolean` | `false` | Vertical layout |
+
+## Type: TabItem
+
+```typescript
+interface TabItem {
+  value: string;
+  label: string;
+  icon?: string;
+  disabled?: boolean;
+}
+```
+
+## Usage
+
+```html
+<heph-tabs
+  .items="$[
+    { value: 'tab1', label: 'Tab 1' },
+    { value: 'tab2', label: 'Tab 2' },
+    { value: 'tab3', label: 'Tab 3' }
+  ]"
+  active-tab="tab1"
+>
+  <div slot="tab-tab1">Content for Tab 1</div>
+  <div slot="tab-tab2">Content for Tab 2</div>
+  <div slot="tab-tab3">Content for Tab 3</div>
+</heph-tabs>
+```

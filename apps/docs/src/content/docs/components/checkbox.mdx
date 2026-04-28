@@ -1,0 +1,41 @@
+---
+title: Checkbox
+description: Checkbox component documentation
+---
+
+# Checkbox
+
+A checkbox component for boolean or multi-select inputs.
+
+## Import
+
+```typescript
+import { HephCheckbox } from '@heph/ui';
+```
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `checked` | `boolean` | `false` | Checked state |
+| `disabled` | `boolean` | `false` | Disables the checkbox |
+| `indeterminate` | `boolean` | `false` | Indeterminate state |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Checkbox size |
+
+## Usage
+
+```html
+<heph-checkbox label="I agree to the terms"></heph-checkbox>
+<heph-checkbox checked label="Checked"></heph-checkbox>
+<heph-checkbox disabled label="Disabled"></heph-checkbox>
+<heph-checkbox indeterminate label="Indeterminate"></heph-checkbox>
+```
+
+## CSS Variables
+
+```css
+heph-checkbox {
+  --heph-checkbox-color: var(--heph-color-primary-500);
+  --heph-checkbox-size: 1.25rem;
+}
+```

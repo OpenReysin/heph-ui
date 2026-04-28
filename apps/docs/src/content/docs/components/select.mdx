@@ -1,0 +1,60 @@
+---
+title: Select
+description: Select component documentation
+---
+
+# Select
+
+A dropdown select component for choosing from options.
+
+## Import
+
+```typescript
+import { HephSelect } from '@heph/ui';
+```
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `label` | `string` | `''` | Label text |
+| `value` | `string` | `''` | Selected value |
+| `options` | `SelectOption[]` | `[]` | Array of options |
+| `disabled` | `boolean` | `false` | Disables the select |
+| `placeholder` | `string` | `'Select an option'` | Placeholder text |
+| `error` | `string` | `''` | Error message |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Select size |
+| `required` | `boolean` | `false` | Marks as required |
+
+## Type: SelectOption
+
+```typescript
+interface SelectOption {
+  value: string;
+  label: string;
+  disabled?: boolean;
+}
+```
+
+## Usage
+
+```html
+<heph-select
+  label="Country"
+  .options="$[
+    { value: 'us', label: 'United States' },
+    { value: 'uk', label: 'United Kingdom' },
+    { value: 'ca', label: 'Canada' }
+  ]"
+></heph-select>
+```
+
+## CSS Variables
+
+```css
+heph-select {
+  --heph-select-background: white;
+  --heph-select-border-color: var(--heph-color-neutral-300);
+  --heph-select-border-radius: var(--heph-radius-md);
+}
+```

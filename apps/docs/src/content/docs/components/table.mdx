@@ -1,0 +1,62 @@
+---
+title: Table
+description: Table component documentation
+---
+
+# Table
+
+A data table component with sorting, selection, and pagination.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `columns` | `TableColumn[]` | `[]` | Column definitions |
+| `data` | `TableRow[]` | `[]` | Table data |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Table size |
+| `variant` | `'default' \| 'striped' \| 'bordered' \| 'hover'` | `'default'` | Table style |
+| `selectable` | `boolean` | `false` | Enable row selection |
+| `sortable` | `boolean` | `false` | Enable column sorting |
+| `paginated` | `boolean` | `false` | Enable pagination |
+| `pageSize` | `number` | `10` | Rows per page |
+
+## Types
+
+```typescript
+interface TableColumn {
+  key: string;
+  label: string;
+  sortable?: boolean;
+  width?: string;
+  align?: 'left' | 'center' | 'right';
+}
+
+interface TableRow {
+  [key: string]: any;
+}
+```
+
+## Events
+
+| Event | Description |
+|-------|-------------|
+| `heph-table-select` | Emitted when rows selected |
+
+## Usage
+
+```html
+<heph-table
+  .columns="$[
+    { key: 'name', label: 'Name', sortable: true },
+    { key: 'email', label: 'Email', sortable: true },
+    { key: 'role', label: 'Role' }
+  ]"
+  .data="$[
+    { name: 'John', email: 'john@example.com', role: 'Admin' },
+    { name: 'Jane', email: 'jane@example.com', role: 'User' }
+  ]"
+  selectable
+  sortable
+  paginated
+></heph-table>
+```

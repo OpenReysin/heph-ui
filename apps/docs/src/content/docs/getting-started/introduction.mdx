@@ -1,0 +1,82 @@
+---
+title: Introduction
+description: Welcome to Heph UI - Enterprise-grade web component library
+---
+
+import { Card } from '@astrojs/starlight/components';
+
+# Welcome to Heph UI
+
+Heph UI is an enterprise-grade web component library built with [Lit.js](https://lit.dev/). It provides a comprehensive set of accessible, customizable, and performant UI components that work seamlessly across all modern browsers and frameworks.
+
+## Features
+
+- **Web Components** - Native browser components that work with any framework
+- **Framework Wrappers** - Official wrappers for React, Vue, and Angular
+- **Accessible** - WCAG 2.1 compliant with full ARIA support
+- **Themable** - CSS custom properties for easy customization
+- **TypeScript** - Full TypeScript support with type definitions
+- **Tree-shakeable** - Import only what you need
+
+## Quick Stats
+
+| Metric | Value |
+|--------|-------|
+| Components | 22+ |
+| Bundle Size | ~100KB (gzipped: ~16KB) |
+| Browser Support | Chrome, Firefox, Safari, Edge |
+| License | MIT |
+
+## Why Heph UI?
+
+<div class="card-grid">
+
+<Card title="Framework Agnostic" icon="puzzle">
+
+Built as native Web Components, Heph UI works with React, Vue, Angular, Svelte, or vanilla HTML/JS.
+
+</Card>
+
+<Card title="Production Ready" icon="rocket">
+
+Thoroughly tested, documented, and optimized for production use with zero-config setup.
+
+</Card>
+
+<Card title="Accessible" icon="lightbulb">
+
+Every component follows WAI-ARIA best practices and passes automated accessibility testing.
+
+</Card>
+
+<Card title="Developer Experience" icon="setting">
+
+TypeScript support, detailed documentation, Storybook integration, and comprehensive API.
+
+</Card>
+
+</div>
+
+## Quick Example
+
+```html
+<script type="module">
+  import '@heph/ui/dist/index.js';
+</script>
+
+<heph-button variant="primary">Click Me</heph-button>
+<heph-input label="Email" placeholder="Enter your email"></heph-input>
+<heph-card>
+  <h3 slot="header">Card Title</h3>
+  <p>Card content goes here.</p>
+</heph-card>
+```
+
+## Next Steps
+
+Ready to get started? Here's how to proceed:
+
+- **[Installation](/getting-started/installation)** - Add Heph UI to your project
+- **[Quick Start](/getting-started/quick-start)** - Build your first component
+- **[Components](/components/button)** - Explore all available components
+- **[Design System](/design-system/colors)** - Learn about theming and styling

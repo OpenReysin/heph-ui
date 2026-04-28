@@ -1,0 +1,128 @@
+---
+title: Installation
+description: How to install and set up Heph UI in your project
+---
+
+# Installation
+
+## Prerequisites
+
+Before installing Heph UI, ensure you have:
+
+- Node.js 20.x or higher
+- pnpm 9.x (recommended) or npm/yarn
+
+## Package Installation
+
+Install the core package using your preferred package manager:
+
+```bash
+# Using pnpm (recommended)
+pnpm add @heph/ui
+
+# Using npm
+npm install @heph/ui
+
+# Using yarn
+yarn add @heph/ui
+```
+
+## CDN Usage
+
+For quick prototyping or simple projects, you can use Heph UI directly from a CDN:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heph UI Demo</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@heph-ui/dist/index.js"></script>
+</head>
+<body>
+  <heph-button>Hello World</heph-button>
+</body>
+</html>
+```
+
+## Framework Integration
+
+### React
+
+Install the React wrapper:
+
+```bash
+pnpm add @heph/react
+```
+
+Usage:
+
+```tsx
+import { HephButton, HephInput } from '@heph/react';
+
+function App() {
+  return (
+    <>
+      <HephButton variant="primary">Click me</HephButton>
+      <HephInput label="Email" placeholder="Enter email" />
+    </>
+  );
+}
+```
+
+### Vue
+
+Install the Vue wrapper:
+
+```bash
+pnpm add @heph/vue
+```
+
+Usage:
+
+```vue
+<script setup>
+import { HephButton, HephInput } from '@heph/vue';
+</script>
+
+<template>
+  <HephButton variant="primary">Click me</HephButton>
+  <HephInput label="Email" placeholder="Enter email" />
+</template>
+```
+
+## Import Styles
+
+Import the CSS variables for theming:
+
+```javascript
+// In your main entry file
+import '@heph/ui/dist/index.css';
+```
+
+Or include in your CSS:
+
+```css
+@import '@heph/ui/dist/index.css';
+```
+
+## TypeScript Support
+
+Heph UI includes TypeScript definitions out of the box. No additional `@types` packages required.
+
+## Verify Installation
+
+To verify the installation was successful, try importing the package:
+
+```javascript
+import { HephButton, HephInput } from '@heph/ui';
+
+console.log(HephButton); // Should log the component class
+```
+
+## Next Steps
+
+- [Quick Start Guide](/getting-started/quick-start)
+- [Component Reference](/components/button)
+- [Design System - CSS Variables](/design-system/css-variables)

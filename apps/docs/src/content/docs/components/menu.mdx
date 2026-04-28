@@ -1,0 +1,48 @@
+---
+title: Menu
+description: Menu component documentation
+---
+
+# Menu
+
+A dropdown menu component.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `items` | `MenuItem[]` | `[]` | Array of menu items |
+| `size` | `'sm' \| 'md' \| 'lg'` | `'md'` | Menu item size |
+| `open` | `boolean` | `false` | Menu open state |
+
+## Type: MenuItem
+
+```typescript
+interface MenuItem {
+  value: string;
+  label: string;
+  icon?: string;
+  disabled?: boolean;
+  separator?: boolean;
+  labelText?: string;
+}
+```
+
+## Events
+
+| Event | Description |
+|-------|-------------|
+| `heph-select` | Emitted when item selected |
+
+## Usage
+
+```html
+<heph-menu
+  open
+  .items="$[
+    { value: 'dashboard', label: 'Dashboard', icon: '🏠' },
+    { value: 'profile', label: 'Profile', icon: '👤' },
+    { value: 'settings', label: 'Settings', icon: '⚙️' }
+  ]"
+></heph-menu>
+```

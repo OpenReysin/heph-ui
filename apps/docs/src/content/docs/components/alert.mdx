@@ -1,0 +1,26 @@
+---
+title: Alert
+description: Alert component documentation
+---
+
+# Alert
+
+Displays important messages to users.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `variant` | `'info' \| 'success' \| 'warning' \| 'error'` | `'info'` | Alert style |
+| `title` | `string` | `''` | Alert title |
+| `dismissible` | `boolean` | `false` | Show close button |
+
+## Usage
+
+```html
+<heph-alert variant="info" title="Info">Information message</heph-alert>
+<heph-alert variant="success" title="Success">Success message</heph-alert>
+<heph-alert variant="warning" title="Warning">Warning message</heph-alert>
+<heph-alert variant="error" title="Error">Error message</heph-alert>
+<heph-alert variant="info" dismissible>Dismissible alert</heph-alert>
+```

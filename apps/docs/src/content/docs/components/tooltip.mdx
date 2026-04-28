@@ -1,0 +1,30 @@
+---
+title: Tooltip
+description: Tooltip component documentation
+---
+
+# Tooltip
+
+A tooltip component for showing additional information on hover.
+
+## Properties
+
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `content` | `string` | `''` | Tooltip content |
+| `position` | `'top' \| 'bottom' \| 'left' \| 'right'` | `'top'` | Tooltip position |
+| `variant` | `'default' \| 'dark' \| 'light' \| 'success' \| 'warning' \| 'error'` | `'default'` | Tooltip style |
+| `showArrow` | `boolean` | `true` | Show arrow |
+| `delay` | `number` | `200` | Show delay in ms |
+
+## Usage
+
+```html
+<heph-tooltip content="Help text" position="top">
+  <heph-button>Hover me</heph-button>
+</heph-tooltip>
+
+<heph-tooltip content="Success!" variant="success">
+  <heph-button variant="outline">Success Tooltip</heph-button>
+</heph-tooltip>
+```
