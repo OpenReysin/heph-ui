@@ -1,0 +1,1 @@
+export { HephTextarea, type TextareaSize } from './textarea.js';

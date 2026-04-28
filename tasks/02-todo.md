@@ -4,12 +4,13 @@
 
 ## Status Overview
 
-| Metric | Value |
-|--------|-------|
-| Components Built | 10 |
-| Target Components | 50+ |
-| Packages | 4/4 |
-| Build Status | ✅ Working (with warnings) |
+| Metric            | Value                     |
+|-------------------|---------------------------|
+| Components Built  | 15                        |
+| Target Components | 50+                       |
+| Packages          | 5/5                       |
+| Bundle Size       | 58.32 KB (gzip: 9.06 KB) |
+| Build Status      | ✅ Working (with warnings) |
 
 ---
 
@@ -46,16 +47,12 @@ export { HephButton } from './button.js';
 | heph-alert | ✅ Done | High |
 | heph-spinner | ✅ Done | Medium |
 | heph-switch | ✅ Done | Medium |
-| heph-textarea | ⏳ Todo | Medium |
-| heph-toggle | ⏳ Todo | Medium |
-| heph-menu | ⏳ Todo | Medium |
-| heph-tabs | ⏳ Todo | Medium |
-| heph-table | ⏳ Todo | Medium |
-| heph-toast | ⏳ Todo | Medium |
-| heph-progress | ⏳ Todo | Medium |
-| heph-skeleton | ⏳ Todo | Medium |
-| heph-dialog | ⏳ Todo | Medium |
-| heph-modal | ⏳ Todo | Medium |
+| heph-textarea | ✅ Done | Medium |
+| heph-progress | ✅ Done | Medium |
+| heph-skeleton | ✅ Done | Medium |
+| heph-divider | ✅ Done | Medium |
+| heph-avatar | ✅ Done | Medium |
+| heph-radio-group | ⏳ Todo | Medium |
 
 **How to add a new component**:
 ```bash

@@ -1,0 +1,1 @@
+export { HephAvatar, type AvatarSize, type AvatarShape } from './avatar.js';

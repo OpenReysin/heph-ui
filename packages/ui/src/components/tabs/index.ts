@@ -1,0 +1,1 @@
+export { HephTabs, HephTabPanel, type TabItem } from './tabs.js';

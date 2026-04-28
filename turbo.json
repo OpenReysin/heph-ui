@@ -9,7 +9,6 @@
       "outputs": [
         "dist/**",
         "build/**",
-        "storybook-static/**",
         "!.turbo/**"
       ],
       "cache": true
@@ -25,23 +24,7 @@
       ],
       "cache": true
     },
-    "test:watch": {
-      "dependsOn": ["build"],
-      "cache": false,
-      "persistent": true
-    },
-    "test:coverage": {
-      "dependsOn": ["build"],
-      "outputs": [
-        "coverage/**"
-      ],
-      "cache": true
-    },
     "lint": {
-      "outputs": [],
-      "cache": false
-    },
-    "lint:fix": {
       "outputs": [],
       "cache": false
     },
@@ -49,10 +32,6 @@
       "dependsOn": ["build"],
       "outputs": [],
       "cache": true
-    },
-    "storybook": {
-      "cache": false,
-      "persistent": true
     },
     "clean": {
       "cache": false
