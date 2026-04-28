@@ -13,6 +13,21 @@
     "lint": {},
     "typecheck": {
       "dependsOn": ["^build"]
+    },
+    "//#dev:react": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["build"]
+    },
+    "//#dev:vue": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["build"]
+    },
+    "//#dev:html": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["build"]
     }
   }
 }
