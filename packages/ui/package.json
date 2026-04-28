@@ -12,10 +12,7 @@
     ".": {
       "import": "./dist/index.js",
       "types": "./dist/index.d.ts"
-    },
-    "./button": "./dist/components/button/index.js",
-    "./input": "./dist/components/input/index.js",
-    "./card": "./dist/components/card/index.js"
+    }
   },
   "files": [
     "dist"

@@ -8,6 +8,7 @@ export default defineConfig({
       tsconfig: './tsconfig.json',
       declaration: true,
       declarationDir: './dist',
+      rootDir: './src',
     }),
   ],
   build: {
@@ -15,7 +16,7 @@ export default defineConfig({
       entry: resolve(__dirname, 'src/index.ts'),
       name: 'HephUI',
       formats: ['es'],
-      fileName: 'heph-ui.es.js',
+      fileName: 'index',
     },
     rollupOptions: {
       external: ['lit', 'lit/decorators.js', 'lit/directives/class-map.js'],

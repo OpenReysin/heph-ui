@@ -1,3 +1,3 @@
 export { HephInput, type InputSize } from './input.js';
 
-export default HephInput;
+export { HephInput as default } from './input.js';

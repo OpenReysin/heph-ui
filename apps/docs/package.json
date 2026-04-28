@@ -3,15 +3,16 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
   },
   "dependencies": {
-    "@heph/ui": "workspace:*"
+    "@astrojs/starlight": "^0.21.5",
+    "@heph/ui": "workspace:*",
+    "astro": "^4.16.19"
   },
   "devDependencies": {
-    "typescript": "^5.9.3",
-    "vite": "^5.4.21"
+    "typescript": "^5.4.3"
   }
 }

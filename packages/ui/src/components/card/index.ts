@@ -8,4 +8,4 @@ export {
   type CardElevation
 } from './card.js';
 
-export default HephCard;
+export { HephCard as default } from './card.js';
