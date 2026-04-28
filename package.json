@@ -1,0 +1,52 @@
+{
+  "name": "heph",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enterprise-grade web component library built with Lit.js",
+  "author": "Heph UI Team",
+  "license": "MIT",
+  "homepage": "https://heph.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heph-ui/heph.git"
+  },
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "test": "turbo test",
+    "test:watch": "turbo test:watch",
+    "test:coverage": "turbo test:coverage",
+    "lint": "turbo lint",
+    "lint:fix": "turbo lint:fix",
+    "typecheck": "turbo typecheck",
+    "storybook": "turbo storybook",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "publish": "turbo build && pnpm -r publish",
+    "clean": "turbo clean",
+    "format": "prettier --write .",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "@typescript-eslint/eslint-plugin": "^7.1.1",
+    "@typescript-eslint/parser": "^7.1.1",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-lit": "^1.11.0",
+    "husky": "^9.0.11",
+    "prettier": "^3.2.5",
+    "turbo": "^1.13.3",
+    "typescript": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@9.0.6",
+  "pnpm": {
+    "overrides": {
+      "lit": "^3.1.2"
+    }
+  }
+}

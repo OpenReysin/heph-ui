@@ -1,0 +1,48 @@
+{
+  "name": "@heph/vue",
+  "version": "0.1.0",
+  "description": "Vue 3 wrapper for Heph UI",
+  "author": "Heph UI Team",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./button": "./dist/components/button.js",
+    "./input": "./dist/components/input.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "lint": "eslint src --ext .ts,.vue",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@heph/ui": "workspace:*",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.4.3",
+    "vite": "^5.1.6",
+    "vue-tsc": "^2.0.6"
+  },
+  "peerDependencies": {
+    "@heph/ui": ">=0.1.0",
+    "vue": "^3.4.0"
+  },
+  "keywords": [
+    "vue",
+    "web-components",
+    "ui-components",
+    "heph"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://npmjs.org"
+  }
+}

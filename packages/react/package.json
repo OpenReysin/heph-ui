@@ -1,0 +1,44 @@
+{
+  "name": "@heph/react",
+  "version": "0.1.0",
+  "description": "React wrapper for Heph UI",
+  "author": "Heph UI Team",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./button": "./dist/components/button.js",
+    "./input": "./dist/components/input.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "lint": "eslint src --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.64",
+    "typescript": "^5.4.3"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "keywords": [
+    "react",
+    "web-components",
+    "ui-components",
+    "heph"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://npmjs.org"
+  }
+}

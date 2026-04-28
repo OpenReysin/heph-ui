@@ -1,0 +1,1 @@
+export { HephBadge, type BadgeVariant, type BadgeSize, type BadgeVariantStyle } from './badge.js';

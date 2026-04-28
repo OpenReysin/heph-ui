@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/@changesets/cli@2.27.1/schema.json",
+  "changelog": [
+    "**/@changesets/cli/changelog",
+    {
+      "repo": "heph-ui/heph"
+    }
+  ],
+  "commit": false,
+  "fixed": [
+    "@heph/ui",
+    "@heph/tokens",
+    "@heph/react",
+    "@heph/vue"
+  ],
+  "linked": [],
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch",
+  "access": "restricted",
+  "allowProjectChangesets": true
+}
