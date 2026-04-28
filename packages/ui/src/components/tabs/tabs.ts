@@ -124,7 +124,7 @@ export class HephTabs extends LitElement {
             <div
               class="heph-tab ${classMap({
                 active: this._activeTab === item.value,
-                disabled: item.disabled
+                disabled: !!item.disabled
               })}"
               @click="${() => this._handleTabClick(item)}"
               role="tab"

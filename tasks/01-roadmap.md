@@ -34,9 +34,9 @@
 
 ### In Progress
 
-- [ ] Fix component exports (TS errors in barrel files)
+- [x] Fix component exports (TS errors in barrel files)
+- [x] Configure Storybook
 - [ ] Add more core components
-- [ ] Configure Storybook
 - [ ] Document site setup
 - [x] TypeScript configuration
 

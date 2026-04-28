@@ -168,9 +168,9 @@ export class HephToast extends LitElement {
     const id = Math.random().toString(36).substring(2, 9);
     const toast: ToastItem = {
       id,
-      variant: 'info',
-      duration: 3000,
-      ...options
+      ...options,
+      variant: options.variant ?? 'info',
+      duration: options.duration ?? 3000,
     };
 
     this._toasts = [...this._toasts, toast];

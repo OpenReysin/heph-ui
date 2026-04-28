@@ -142,7 +142,7 @@ export class HephRadioGroup extends LitElement {
           ${this.options.map(opt => html`
             <div
               class="heph-radio ${classMap({
-                disabled: this.disabled || opt.disabled
+                disabled: !!(this.disabled || opt.disabled)
               })}"
               @click="${() => !this.disabled && !opt.disabled && this._handleChange(opt.value)}"
               role="radio"

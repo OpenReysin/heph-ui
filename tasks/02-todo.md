@@ -52,7 +52,7 @@ export { HephButton } from './button.js';
 | heph-skeleton | ✅ Done | Medium |
 | heph-divider | ✅ Done | Medium |
 | heph-avatar | ✅ Done | Medium |
-| heph-radio-group | ⏳ Todo | Medium |
+| heph-radio-group | ✅ Done | Medium |
 
 **How to add a new component**:
 ```bash
@@ -67,13 +67,13 @@ mkdir -p packages/ui/src/components/select
 ### 🟡 Medium Priority
 
 #### 3. Set Up Storybook
-**Status**: ⏳ Todo
+**Status**: ✅ Done
 
 **Tasks**:
-- [ ] Install Storybook: `pnpm add -Dw @storybook/web-components`
-- [ ] Configure `.storybook/main.ts`
-- [ ] Create stories for each component
-- [ ] Add accessibility addon
+- [x] Install Storybook: `pnpm add -Dw @storybook/web-components`
+- [x] Configure `.storybook/main.ts`
+- [x] Create stories for each component
+- [x] Add accessibility addon
 
 #### 4. Add Tests
 **Status**: ⏳ Todo
@@ -116,6 +116,9 @@ mkdir -p packages/ui/src/components/select
 | Create alert component | 2026-04-28 |
 | Create spinner component | 2026-04-28 |
 | Create switch component | 2026-04-28 |
+| Fix TypeScript build errors | 2026-04-28 |
+| Set up Storybook | 2026-04-28 |
+| Create Button stories | 2026-04-28 |
 
 ---
 
